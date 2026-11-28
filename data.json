@@ -3935,6 +3935,94 @@
       ],
       "notes": "Bench set 3 gave 7 reps, so bench goes to 170. Close grip as prescribed. Row 155 and overhead press 85, both 5 lb up. Seated calf raises not done, moved to 11/20. Pain 1/10. Left felt weaker than right and a little stiff this morning.",
       "achillesPain": 1
+    },
+    {
+      "date": "2026-11-20",
+      "type": "training",
+      "activity": "Seated calves, pulldown, arms, core (Fri Phase 3)",
+      "exercises": [
+        {
+          "name": "Seated Calf Raise (HSR)",
+          "sets": "3x8",
+          "weight": "185 lbs"
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": "2x6-8",
+          "weight": "145 lbs",
+          "notes": "5 lb over the 140 prescribed."
+        },
+        {
+          "name": "Dumbbell Lateral Raise",
+          "sets": "3x12",
+          "weight": "15 lb DBs"
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": "3x10-12",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Cable Biceps Curl",
+          "sets": "3x10-12",
+          "weight": "45 lbs",
+          "notes": "3 lb over the 42 prescribed."
+        },
+        {
+          "name": "Pallof Press",
+          "sets": "2x6/side",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Cable Woodchop (Low-to-High)",
+          "sets": "2x6/side",
+          "weight": "40 lbs",
+          "notes": "3 lb over the 37 prescribed."
+        }
+      ],
+      "notes": "No basketball. Seated calves moved from 11/19, done as prescribed. Pulldown 145 and biceps curl 45 went up. Lateral raise at the top of the range, 12 reps. Pallof and woodchop at 40 lb, bottom of the rep range."
+    },
+    {
+      "date": "2026-11-21",
+      "type": "recovery",
+      "activity": "Rest day",
+      "notes": "Planned rest and weigh-in. No weigh-in."
+    },
+    {
+      "date": "2026-11-22",
+      "type": "game",
+      "activity": "Basketball",
+      "duration": "30 min",
+      "notes": "Sunday AM. No calf or achilles pain.",
+      "intensity": "high",
+      "achillesPain": 0
+    },
+    {
+      "date": "2026-11-22",
+      "type": "game",
+      "activity": "Hockey",
+      "duration": "50 min",
+      "notes": "Sunday PM, second game of the day. No calf or achilles pain.",
+      "intensity": "high",
+      "achillesPain": 0
+    },
+    {
+      "date": "2026-11-23",
+      "type": "recovery",
+      "activity": "Rest day",
+      "notes": "Day after a two-game Sunday (both high). Morning read: mild pain on both sides (about 1-2/10), stiffness under 15 minutes."
+    },
+    {
+      "date": "2026-11-24",
+      "type": "recovery",
+      "activity": "Rest day",
+      "notes": "Planned run 1 (basketball, 60 min cap) did not happen. Not made up."
+    },
+    {
+      "date": "2026-11-25",
+      "type": "recovery",
+      "activity": "Rest (Thanksgiving week)",
+      "notes": "No training 11/25 to 11/28, Thanksgiving week. Week 38 lower (Wed), upper and seated calves (Thu), and Friday run, pulldown, arms and core did not run. No weigh-in 11/28. Week 38 delivered 0 of 2 lift days and 0 of 2 runs."
     }
   ],
   "scienceReviews": [
@@ -4508,6 +4596,10 @@
       "date": "2026-11-09",
       "achillesPainAM": 0,
       "notes": "Morning after the two-game Sunday. No stiffness, no pain."
+    },
+    {
+      "date": "2026-11-23",
+      "notes": "Morning after the two-game Sunday. Mild pain both sides, about 1-2/10. Stiffness under 15 minutes."
     }
   ],
   "modifiedWeeks": {

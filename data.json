@@ -10248,9 +10248,47 @@
         {
           "day": "Sat",
           "date": "2026-11-28",
-          "type": "rest",
-          "desc": "Rest, weigh-in",
-          "longDesc": "Weigh-in in the usual conditions: morning, after voiding, before breakfast, same scale. Morning read."
+          "type": "training",
+          "desc": "Pulldown, arms, core",
+          "longDesc": "Moved from Thursday 12/3. About 25 minutes, no barbell, no leg or calf work: basketball is tomorrow morning. New cable stack: match the effort, not the number, and report the loads. Skip the weigh-in today; weigh in next Saturday morning.",
+          "exercises": [
+            {
+              "name": "Lat Pulldown",
+              "sets": "2x6-8",
+              "weight": "145 lbs",
+              "notes": "Full stretch at the top, bar to upper chest. Both sets to failure. Report reps per set."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "3x10-12",
+              "weight": "17.5 lb DBs",
+              "notes": "Up from 15 after 3x12. Use 20 if there are no 17.5s. Raise to shoulder height. Last set to failure."
+            },
+            {
+              "name": "Cable Triceps Pushdown",
+              "sets": "3x10-12",
+              "weight": "40 lbs",
+              "notes": "Elbows pinned, full lockout. Last set to failure. Report reps per set."
+            },
+            {
+              "name": "Cable Biceps Curl",
+              "sets": "3x10-12",
+              "weight": "45 lbs",
+              "notes": "Full extension at the bottom, no swing. Last set to failure. Report reps per set."
+            },
+            {
+              "name": "Pallof Press",
+              "sets": "2x6-8/side",
+              "weight": "40 lbs",
+              "notes": "Arms fully extended, resist the pull. Add weight only after 8 on both sides. Last set to failure."
+            },
+            {
+              "name": "Cable Woodchop (Low-to-High)",
+              "sets": "2x6-8/side",
+              "weight": "40 lbs",
+              "notes": "Rotate through the trunk, not the arms. Add weight only after 8 on both sides. Skip if the lower back complains."
+            }
+          ]
         }
       ]
     },
@@ -10258,7 +10296,7 @@
       "title": "New gym, Sunday shape",
       "blockLabel": "Power and jump",
       "subtitle": "Runs Sun, Tue, Thu. Lower Friday. New gym.",
-      "reason": "New gym in New York. Hockey Sundays are over. Sunday basketball is on this week, so the runs are Sunday, Tuesday and Thursday, capped at 60 minutes each. The cap does not rise this week: Week 38 had no runs.\n\nUpper body and seated calves go right after Tuesday's run. Pulldown, arms and core go right after Thursday's run. Lower body goes Friday, on legs that did not play that day, 48 hours before the next Sunday. If a run does not happen, do the lift anyway.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it. That number carries forward.\n\nNo deload in Week 40. Thanksgiving week did that job.",
+      "reason": "New gym in New York. Hockey Sundays are over. Sunday basketball is on this week, so the runs are Sunday, Tuesday and Thursday, capped at 60 minutes each. The cap does not rise this week: Week 38 had no runs.\n\nUpper body and seated calves go right after Tuesday's run. Pulldown, arms and core ran early, on Saturday 11/28, so Thursday is a run only. Lower body goes Friday, on legs that did not play that day, 48 hours before the next Sunday. If a run does not happen, do the lift anyway.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it. That number carries forward.\n\nNo deload in Week 40. Thanksgiving week did that job.",
       "schedule": [
         {
           "day": "Sun",
@@ -10338,50 +10376,14 @@
           "day": "Thu",
           "date": "2026-12-03",
           "type": "training",
-          "desc": "Run, then pulldown, arms, core",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and core right after, about 25 minutes. No barbell, no calf work today. New cable stack: match the effort, not the number, and report the loads.",
+          "desc": "Run 3: basketball",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Nothing else today. Pulldown, arms and core moved to Saturday 11/28.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
               "sets": "11:30 AM, 60 min cap",
               "weight": "game",
               "notes": "Stop at 60 minutes. Stop early if calf or achilles pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
-            },
-            {
-              "name": "Lat Pulldown",
-              "sets": "2x6-8",
-              "weight": "145 lbs",
-              "notes": "Full stretch at the top, bar to upper chest. Both sets to failure. Report reps per set."
-            },
-            {
-              "name": "Dumbbell Lateral Raise",
-              "sets": "3x10-12",
-              "weight": "17.5 lb DBs",
-              "notes": "Up from 15 after 3x12. Use 20 if there are no 17.5s. Raise to shoulder height. Last set to failure."
-            },
-            {
-              "name": "Cable Triceps Pushdown",
-              "sets": "3x10-12",
-              "weight": "40 lbs",
-              "notes": "Elbows pinned, full lockout. Last set to failure. Report reps per set."
-            },
-            {
-              "name": "Cable Biceps Curl",
-              "sets": "3x10-12",
-              "weight": "45 lbs",
-              "notes": "Full extension at the bottom, no swing. Last set to failure. Report reps per set."
-            },
-            {
-              "name": "Pallof Press",
-              "sets": "2x6-8/side",
-              "weight": "40 lbs",
-              "notes": "Arms fully extended, resist the pull. Add weight only after 8 on both sides. Last set to failure."
-            },
-            {
-              "name": "Cable Woodchop (Low-to-High)",
-              "sets": "2x6-8/side",
-              "weight": "40 lbs",
-              "notes": "Rotate through the trunk, not the arms. Add weight only after 8 on both sides. Skip if the lower back complains."
             }
           ]
         },

@@ -10362,7 +10362,7 @@
           "date": "2026-12-01",
           "type": "training",
           "desc": "Run, then upper body and seated calves",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then lift right after. Upper body is not affected by playing first. Seated calves go last, after the barbell. Bench carries the one calibration set of the week. Every other barbell set stops at five. Pallof press and woodchop moved here from Saturday. They go last.",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then lift right after; upper body is not affected by playing first. Order: barbell, then seated calves, then Pallof press and woodchop (moved from Saturday). Bench carries the one calibration set of the week. Every other barbell set stops at five.",
           "exercises": [
             {
               "name": "Basketball (pickup)",

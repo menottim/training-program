@@ -4029,7 +4029,8 @@
       "type": "game",
       "activity": "Basketball",
       "duration": "30 min",
-      "notes": "Sunday AM pickup. Run 1 of Week 39. Under the 60 minute cap."
+      "notes": "Sunday AM pickup. Run 1 of Week 39. Under the 60 minute cap.",
+      "intensity": "high"
     }
   ],
   "scienceReviews": [

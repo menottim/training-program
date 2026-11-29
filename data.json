@@ -10362,7 +10362,7 @@
           "date": "2026-12-01",
           "type": "training",
           "desc": "Run, then upper body and seated calves",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then lift right after. Upper body is not affected by playing first. Seated calves go last, after the barbell. Bench carries the one calibration set of the week. Every other barbell set stops at five.",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then lift right after. Upper body is not affected by playing first. Seated calves go last, after the barbell. Bench carries the one calibration set of the week. Every other barbell set stops at five. Pallof press and woodchop moved here from Saturday. They go last.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
@@ -10399,6 +10399,18 @@
               "sets": "3x8",
               "weight": "185 lbs",
               "notes": "New machine: start near 185 and adjust so rep 8 is the last full-tempo rep. Report the load. Knees bent, full range, 3s up and 3s down. Fallback: barbell on the knees."
+            },
+            {
+              "name": "Pallof Press",
+              "sets": "2x6-8/side",
+              "weight": "40 lbs",
+              "notes": "Arms fully extended, resist the pull. Add weight only after 8 on both sides. Last set to failure."
+            },
+            {
+              "name": "Cable Woodchop (Low-to-High)",
+              "sets": "2x6-8/side",
+              "weight": "40 lbs",
+              "notes": "Rotate through the trunk, not the arms. Add weight only after 8 on both sides. Skip if the lower back complains."
             }
           ]
         },

@@ -4075,6 +4075,42 @@
       "intensity": "high",
       "notes": "Tuesday 11:30 pickup. Run 2 of Week 39. Under the 60 minute cap. No calf or achilles pain. Upper day did not run after; moved to Wednesday.",
       "achillesPain": 0
+    },
+    {
+      "date": "2026-12-02",
+      "type": "training",
+      "activity": "Upper body, seated calves (Wed Phase 3)",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": "1x3, 2x5",
+          "weight": "170/165/165 lbs",
+          "notes": "170 for 3 only. Dropped to 165. Set 3 was the 5+ set: 5 reps."
+        },
+        {
+          "name": "Close Grip Bench Press",
+          "sets": "3x5",
+          "weight": "125 lbs"
+        },
+        {
+          "name": "Bent Over Barbell Row",
+          "sets": "3x5",
+          "weight": "155 lbs"
+        },
+        {
+          "name": "Strict Overhead Press",
+          "sets": "3x5",
+          "weight": "95/95/85 lbs",
+          "notes": "Set 2 at 95 was hard, good form. Set 3 dropped to 85."
+        },
+        {
+          "name": "Seated Calf Raise (HSR)",
+          "sets": "1x8, 2x10",
+          "weight": "180 lbs",
+          "notes": "New machine. Sets 2 and 3 went past 8, so the load was under an 8RM."
+        }
+      ],
+      "notes": "First upper day at the new gym, 13 days after the last one. Moved from Tuesday. Bench 170 was too heavy; 165x5 on the 5+ set holds 165. OHP 95 for two sets. Seated calves 180, go to about 195 next. Core skipped: no landmine, out of time."
     }
   ],
   "scienceReviews": [

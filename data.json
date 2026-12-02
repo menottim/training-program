@@ -4062,6 +4062,12 @@
       "achillesPain": 0
     },
     {
+      "date": "2026-11-30",
+      "type": "recovery",
+      "activity": "Rest day",
+      "notes": "Day after Sunday basketball. Morning read: mild pain (about 1-2/10), stiffness under 15 minutes."
+    },
+    {
       "date": "2026-12-01",
       "type": "game",
       "activity": "Basketball",
@@ -4652,6 +4658,10 @@
     {
       "date": "2026-11-23",
       "notes": "Morning after the two-game Sunday. Mild pain both sides, about 1-2/10. Stiffness under 15 minutes."
+    },
+    {
+      "date": "2026-11-30",
+      "notes": "Morning after Sunday basketball (30 min, high). Mild pain, about 1-2/10, side not given. Stiffness under 15 minutes."
     }
   ],
   "modifiedWeeks": {

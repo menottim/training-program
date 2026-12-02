@@ -4067,7 +4067,8 @@
       "activity": "Basketball",
       "duration": "40 min",
       "intensity": "high",
-      "notes": "Tuesday 11:30 pickup. Run 2 of Week 39. Under the 60 minute cap."
+      "notes": "Tuesday 11:30 pickup. Run 2 of Week 39. Under the 60 minute cap. No calf or achilles pain. Upper day did not run after; moved to Wednesday.",
+      "achillesPain": 0
     }
   ],
   "scienceReviews": [
@@ -10340,8 +10341,8 @@
     "39": {
       "title": "New gym, Sunday shape",
       "blockLabel": "Power and jump",
-      "subtitle": "Runs Sun, Tue, Thu. Lower Friday. New gym.",
-      "reason": "New gym in New York. Hockey Sundays are over. Sunday basketball is on this week, so the runs are Sunday, Tuesday and Thursday, capped at 60 minutes each. The cap does not rise this week: Week 38 had no runs.\n\nUpper body and seated calves go right after Tuesday's run. Pulldown, arms and core ran early, on Saturday 11/28, so Thursday is a run only. Lower body goes Friday, on legs that did not play that day, 48 hours before the next Sunday. If a run does not happen, do the lift anyway.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it. That number carries forward.\n\nNo deload in Week 40. Thanksgiving week did that job.",
+      "subtitle": "Runs Sun, Tue, Fri. New gym.",
+      "reason": "New gym in New York. Runs are now Sunday, Tuesday and Friday, capped at 60 minutes each.\n\nThis week only: the Tuesday upper day did not run, so upper body goes Wednesday and lower body goes Thursday, the day before Friday's run. From Week 40, lower body goes Wednesday.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it.\n\nNo deload in Week 40. Thanksgiving week did that job.",
       "schedule": [
         {
           "day": "Sun",
@@ -10368,16 +10369,25 @@
         {
           "day": "Tue",
           "date": "2026-12-01",
-          "type": "training",
-          "desc": "Run, then upper body and seated calves",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then lift right after; upper body is not affected by playing first. Order: barbell, then seated calves, then Pallof press and woodchop (moved from Saturday). Bench carries the one calibration set of the week. Every other barbell set stops at five.",
+          "type": "game",
+          "desc": "Run: basketball",
+          "longDesc": "Played 40 minutes. The upper day moved to Wednesday.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
               "sets": "11:30 AM, 60 min cap",
               "weight": "game",
               "notes": "Stop at 60 minutes. Stop early if calf or achilles pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
-            },
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "date": "2026-12-02",
+          "type": "training",
+          "desc": "Upper body, seated calves, core",
+          "longDesc": "Moved from Tuesday. No basketball today. Order: barbell, then seated calves, then Pallof press and woodchop. Bench carries the one calibration set of the week. Every other barbell set stops at five.",
+          "exercises": [
             {
               "name": "Bench Press",
               "sets": "3x5, set 3 = 5+",
@@ -10423,33 +10433,11 @@
           ]
         },
         {
-          "day": "Wed",
-          "date": "2026-12-02",
-          "type": "rest",
-          "desc": "Rest",
-          "longDesc": "No basketball, no lifting. A 20 to 30 minute walk or easy bike is fine."
-        },
-        {
           "day": "Thu",
           "date": "2026-12-03",
           "type": "training",
-          "desc": "Run 3: basketball",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Nothing else today. Pulldown, arms and core moved to Saturday 11/28.",
-          "exercises": [
-            {
-              "name": "Basketball (pickup)",
-              "sets": "11:30 AM, 60 min cap",
-              "weight": "game",
-              "notes": "Stop at 60 minutes. Stop early if calf or achilles pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
-            }
-          ]
-        },
-        {
-          "day": "Fri",
-          "date": "2026-12-04",
-          "type": "training",
           "desc": "Standing calves, lower body",
-          "longDesc": "No basketball. Standing calves first, then barbell. Loads restart about 7% lower after 16 days off. Every barbell set ends at the first slow rep. No reps-plus set. New trap bar: check its weight before you load it.",
+          "longDesc": "Moved from Friday, because the runs are now Tuesday and Friday. This is the day before a run, once only. Loads restart about 7% lower after 16 days off. Every barbell set ends at the first slow rep. New trap bar: check its weight before you load it.",
           "exercises": [
             {
               "name": "Single-Leg Calf Raise (HSR)",
@@ -10480,6 +10468,45 @@
               "sets": "2x10-12",
               "weight": "17.5 lb DBs",
               "notes": "Raise to shoulder height. Last set to failure."
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "date": "2026-12-04",
+          "type": "training",
+          "desc": "Run, then pulldown and arms",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown and arms right after, about 20 minutes. Core ran Wednesday. No barbell, no calf work today.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "11:30 AM, 60 min cap",
+              "weight": "game",
+              "notes": "Stop at 60 minutes. Stop early if calf or achilles pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": "2x6-8",
+              "weight": "145 lbs",
+              "notes": "Full stretch at the top, bar to upper chest. Both sets to failure. Report reps per set."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "3x10-12",
+              "weight": "17.5 lb DBs",
+              "notes": "Up from 15 after 3x12. Use 20 if there are no 17.5s. Raise to shoulder height. Last set to failure."
+            },
+            {
+              "name": "Cable Triceps Pushdown",
+              "sets": "3x10-12",
+              "weight": "40 lbs",
+              "notes": "Elbows pinned, full lockout. Last set to failure. Report reps per set."
+            },
+            {
+              "name": "Cable Biceps Curl",
+              "sets": "3x10-12",
+              "weight": "45 lbs",
+              "notes": "Full extension at the bottom, no swing. Last set to failure. Report reps per set."
             }
           ]
         },

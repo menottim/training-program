@@ -40,10 +40,12 @@ __From 2026-11-10 to at least the end of February 2027 the athlete has free week
 
 - __Basketball days are tendon days. Cluster them, then rest.__ Never two basketball days in a row. Leave about 48 hours between them.
 - __The athlete picks the run days each week; runs are available at 11:30 AM most weekdays.__ The rules are fixed, the days are not: never two run days in a row, never the day after a Sunday game, at most 3 basketball days a week including Sunday. A missed run is not made up on a consecutive day. Log each session on the day it actually ran.
-- __Author each week once the athlete says whether he plays that Sunday (his choice, 2026-11-28).__ Ask before the week rolls over. Two shapes:
-  - __No Sunday game:__ Mon run then upper and seated calves; Wed run then pulldown, arms and core; Fri run; Sat lower and standing calves, weigh-in. Sun, Tue and Thu rest.
-  - __Sunday game:__ Sun basketball; Tue run then upper and seated calves; Thu run then pulldown, arms and core; Fri lower and standing calves. Mon, Wed and Sat rest, weigh-in Sat.
-  - __Christmas week (12/20 to 12/26):__ no Fri run, no Sat lower. Lower moves to the day after the week's first run (Tue in the no-Sunday shape, Wed in the Sunday shape).
+- __Run days are Sunday, Tuesday and Friday (set 2026-12-02 by the athlete).__ This replaces the two shapes set on 2026-11-28. Standing shape:
+  - Sun run. Mon rest. Tue run, then upper and seated calves. Wed lower and standing calves. Thu rest. Fri run, then pulldown, arms and core. Sat rest, weigh-in.
+  - Wednesday is the only lower slot that is the day after a run and not the day before one. If a Sunday is skipped, the shape does not change.
+  - Week 39 was a one-time exception: upper ran Wed 12/2 and lower Thu 12/3, the day before a run, because the Tuesday upper did not happen.
+  - __Christmas week (12/20 to 12/26):__ off 12/24 to 12/26, so the Fri run drops. The rest of the shape stands.
+  - The athlete chose on 2026-11-28 to have each week authored once he confirms that Sunday. Ask before the week rolls over.
 - __Upper body may go right after a run. Lower body may not. Changed 2026-11-28 at the athlete's request__, replacing the 11/11 rule that kept all barbell work off run days. Placement:
   - Upper body and seated calves go right after one run. Pulldown, arms and core go right after another.
   - Lower body and standing calves go on a non-run day: the day after a run, and never the day before one.

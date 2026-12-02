@@ -4060,6 +4060,14 @@
       "notes": "Sunday AM pickup. Run 1 of Week 39. Under the 60 minute cap. No calf or achilles pain.",
       "intensity": "high",
       "achillesPain": 0
+    },
+    {
+      "date": "2026-12-01",
+      "type": "game",
+      "activity": "Basketball",
+      "duration": "40 min",
+      "intensity": "high",
+      "notes": "Tuesday 11:30 pickup. Run 2 of Week 39. Under the 60 minute cap."
     }
   ],
   "scienceReviews": [

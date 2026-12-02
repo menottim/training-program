@@ -4110,7 +4110,8 @@
           "notes": "New machine. Sets 2 and 3 went past 8, so the load was under an 8RM."
         }
       ],
-      "notes": "First upper day at the new gym, 13 days after the last one. Moved from Tuesday. Bench 170 was too heavy; 165x5 on the 5+ set holds 165. OHP 95 for two sets. Seated calves 180, go to about 195 next. Core skipped: no landmine, out of time."
+      "notes": "First upper day at the new gym, 13 days after the last one. Moved from Tuesday. Bench 170 was too heavy; 165x5 on the 5+ set holds 165. OHP 95 for two sets. Seated calves 180, go to about 195 next. Core skipped: no landmine, out of time. No calf or achilles pain.",
+      "achillesPain": 0
     }
   ],
   "scienceReviews": [

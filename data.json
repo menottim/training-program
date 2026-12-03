@@ -10389,7 +10389,7 @@
       "title": "New gym, Sunday shape",
       "blockLabel": "Power and jump",
       "subtitle": "Runs Sun, Tue, Fri. New gym.",
-      "reason": "New gym in New York. Runs are now Sunday, Tuesday and Friday, capped at 60 minutes each.\n\nThis week only: the Tuesday upper day did not run, so upper body goes Wednesday and lower body goes Thursday, the day before Friday's run. From Week 40, lower body goes Wednesday.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it.\n\nNo deload in Week 40. Thanksgiving week did that job.",
+      "reason": "New gym in New York. Runs are now Sunday, Tuesday and Friday, capped at 60 minutes each.\n\nThis week only: the Tuesday upper day did not run, so upper body went Wednesday. No game Sunday 12/6, so lower body goes Saturday, the day after Friday's run. From Week 40, lower body goes Wednesday.\n\nUpper loads carry from 11/19. Lower loads restart about 7% lower after 16 days off, then return to 260, 175 and 145 next week if every set is crisp.\n\nNew machines and a new cable stack load differently. On the first session, find the working load by effort and report it.\n\nNo deload in Week 40. Thanksgiving week did that job.",
       "schedule": [
         {
           "day": "Sun",
@@ -10482,41 +10482,9 @@
         {
           "day": "Thu",
           "date": "2026-12-03",
-          "type": "training",
-          "desc": "Standing calves, lower body",
-          "longDesc": "Moved from Friday, because the runs are now Tuesday and Friday. This is the day before a run, once only. Loads restart about 7% lower after 16 days off. Every barbell set ends at the first slow rep. New trap bar: check its weight before you load it.",
-          "exercises": [
-            {
-              "name": "Single-Leg Calf Raise (HSR)",
-              "sets": "3x6/leg",
-              "weight": "BW + 67 lb/leg, machine",
-              "notes": "New machine: adjust so rep 6 is the last full-tempo rep, and report the load. Floor range, no heel drop, 3s up and 3s down. Fallback: 35 lb dumbbell held."
-            },
-            {
-              "name": "Trap Bar Deadlift",
-              "sets": "3x5",
-              "weight": "240 lbs",
-              "notes": "Restart load. Every rep fast. End the set at the first rep that slows visibly. Brace before each pull."
-            },
-            {
-              "name": "Back Squat",
-              "sets": "3x5",
-              "weight": "165 lbs",
-              "notes": "Restart load. At least parallel, heels flat. Every rep fast. End the set at the first slow rep."
-            },
-            {
-              "name": "Barbell Romanian Deadlift",
-              "sets": "3x5",
-              "weight": "135 lbs",
-              "notes": "Restart load. Hinge to a hamstring stretch, flat back, bar close to the legs."
-            },
-            {
-              "name": "Dumbbell Lateral Raise",
-              "sets": "2x10-12",
-              "weight": "17.5 lb DBs",
-              "notes": "Raise to shoulder height. Last set to failure."
-            }
-          ]
+          "type": "rest",
+          "desc": "Rest",
+          "longDesc": "No basketball, no lifting. Lower body moved to Saturday. A 20 to 30 minute walk or easy bike is fine."
         },
         {
           "day": "Fri",
@@ -10560,9 +10528,41 @@
         {
           "day": "Sat",
           "date": "2026-12-05",
-          "type": "rest",
-          "desc": "Rest, weigh-in",
-          "longDesc": "Weigh in: morning, after the bathroom, before breakfast, minimal clothing, same scale each week. Report weight and body fat. Tell the coach by tonight if you will play Sunday."
+          "type": "training",
+          "desc": "Weigh-in, standing calves, lower body",
+          "longDesc": "Weigh in first: morning, after the bathroom, before breakfast, same scale. Then standing calves, then barbell. No game Sunday, so this is not the day before a run. Loads restart about 7% lower after 17 days off. Every barbell set ends at the first slow rep. New trap bar: check its weight before you load it.",
+          "exercises": [
+            {
+              "name": "Single-Leg Calf Raise (HSR)",
+              "sets": "3x6/leg",
+              "weight": "BW + 67 lb/leg, machine",
+              "notes": "New machine: adjust so rep 6 is the last full-tempo rep, and report the load. Floor range, no heel drop, 3s up and 3s down. Fallback: 35 lb dumbbell held."
+            },
+            {
+              "name": "Trap Bar Deadlift",
+              "sets": "3x5",
+              "weight": "240 lbs",
+              "notes": "Restart load. Every rep fast. End the set at the first rep that slows visibly. Brace before each pull."
+            },
+            {
+              "name": "Back Squat",
+              "sets": "3x5",
+              "weight": "165 lbs",
+              "notes": "Restart load. At least parallel, heels flat. Every rep fast. End the set at the first slow rep."
+            },
+            {
+              "name": "Barbell Romanian Deadlift",
+              "sets": "3x5",
+              "weight": "135 lbs",
+              "notes": "Restart load. Hinge to a hamstring stretch, flat back, bar close to the legs."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "2x10-12",
+              "weight": "17.5 lb DBs",
+              "notes": "Raise to shoulder height. Last set to failure."
+            }
+          ]
         }
       ]
     }

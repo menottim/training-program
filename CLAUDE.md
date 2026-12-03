@@ -43,7 +43,7 @@ __From 2026-11-10 to at least the end of February 2027 the athlete has free week
 - __Run days are Sunday, Tuesday and Friday (set 2026-12-02 by the athlete).__ This replaces the two shapes set on 2026-11-28. Standing shape:
   - Sun run. Mon rest. Tue run, then upper and seated calves. Wed lower and standing calves. Thu rest. Fri run, then pulldown, arms and core. Sat rest, weigh-in.
   - Wednesday is the only lower slot that is the day after a run and not the day before one. If a Sunday is skipped, the shape does not change.
-  - Week 39 was a one-time exception: upper ran Wed 12/2 and lower Thu 12/3, the day before a run, because the Tuesday upper did not happen.
+  - Week 39 was a one-time exception: upper ran Wed 12/2 because the Tuesday upper did not happen, and lower ran Sat 12/5 because there was no game Sunday 12/6.
   - __Christmas week (12/20 to 12/26):__ off 12/24 to 12/26, so the Fri run drops. The rest of the shape stands.
   - The athlete chose on 2026-11-28 to have each week authored once he confirms that Sunday. Ask before the week rolls over.
 - __Upper body may go right after a run. Lower body may not. Changed 2026-11-28 at the athlete's request__, replacing the 11/11 rule that kept all barbell work off run days. Placement:

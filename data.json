@@ -4115,9 +4115,23 @@
     },
     {
       "date": "2026-12-04",
-      "type": "recovery",
-      "activity": "Run skipped",
-      "notes": "Planned run 3 of Week 39 skipped. Not made up. Pulldown and arms still planned today."
+      "type": "training",
+      "activity": "Pulldown, arms (Fri Phase 3)",
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "sets": "2x8",
+          "weight": "145 lbs",
+          "notes": "Top of the range on both sets."
+        },
+        {
+          "name": "Dumbbell Lateral Raise",
+          "sets": "3x6",
+          "weight": "20 lb DBs",
+          "notes": "No 17.5s at this gym. 20s for 6 reps per set."
+        }
+      ],
+      "notes": "Run 3 of Week 39 skipped, not made up. Pulldown at the top of the range: add one plate next time. Lateral raise jumped to 20s for lack of 17.5s."
     }
   ],
   "scienceReviews": [

@@ -4144,6 +4144,36 @@
       ],
       "notes": "Run 3 of Week 39 skipped, not made up. Pulldown at the top of the range: add one plate next time. Lateral raise jumped to 20s for lack of 17.5s. Pushdown 42.5 at 3x12: add one plate next time. Curl 47.5 holds until all sets reach 12. Calf and achilles: 1/10 stiffness, both sides.",
       "achillesPain": 1
+    },
+    {
+      "date": "2026-12-05",
+      "type": "training",
+      "activity": "Lower body (Sat Phase 3)",
+      "exercises": [
+        {
+          "name": "Back Squat",
+          "sets": "3x5",
+          "weight": "165 lbs"
+        },
+        {
+          "name": "Hack Squat",
+          "sets": "1x5, 1x5, 1x5, 1x5",
+          "weight": "60/85/105/145 lbs",
+          "notes": "Ramp to 145 for 5. Ran in place of the trap bar deadlift."
+        },
+        {
+          "name": "Barbell Romanian Deadlift",
+          "sets": "3x5",
+          "weight": "135 lbs"
+        },
+        {
+          "name": "Single-Leg Calf Raise",
+          "sets": "as done",
+          "weight": "bodyweight",
+          "notes": "Bodyweight only. Does not count as a heavy calf session."
+        }
+      ],
+      "notes": "First lower day at the new gym, 17 days after the last one. Squat 165 and RDL 135 as prescribed. Hack squat in place of the trap bar. Standing calves at bodyweight only."
     }
   ],
   "scienceReviews": [

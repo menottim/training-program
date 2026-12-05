@@ -4159,7 +4159,7 @@
           "name": "Hack Squat",
           "sets": "1x5, 1x5, 1x5, 1x5",
           "weight": "60/85/105/145 lbs",
-          "notes": "Ramp to 145 for 5. Ran in place of the trap bar deadlift."
+          "notes": "Ramp to 145 for 5. Trap bar was taken."
         },
         {
           "name": "Barbell Romanian Deadlift",
@@ -4170,10 +4170,11 @@
           "name": "Single-Leg Calf Raise",
           "sets": "as done",
           "weight": "bodyweight",
-          "notes": "Bodyweight only. Does not count as a heavy calf session."
+          "notes": "Standing calf machine was taken. Bodyweight only; does not count as a heavy calf session."
         }
       ],
-      "notes": "First lower day at the new gym, 17 days after the last one. Squat 165 and RDL 135 as prescribed. Hack squat in place of the trap bar. Standing calves at bodyweight only."
+      "notes": "First lower day at the new gym, 17 days after the last one. Squat 165 and RDL 135 as prescribed, every set fast. Trap bar was taken, so hack squat ran in its place. Standing calf machine was taken, so single-leg calves ran at bodyweight only. No weigh-in. Calf and achilles: 1/10 stiffness, both sides.",
+      "achillesPain": 1
     }
   ],
   "scienceReviews": [
@@ -10626,7 +10627,7 @@
       "title": "Standing shape, first full week",
       "blockLabel": "Power and jump",
       "subtitle": "Runs Tue and Fri. Lower Wednesday.",
-      "reason": "No game Sunday 12/6. Runs are Tuesday and Friday. Upper body and seated calves go right after Tuesday's run. Lower body goes Wednesday, the day after a run and two days before the next one. Pulldown and arms go right after Friday's run.\n\nNo deload this week. Thanksgiving week did that job.\n\nBench holds at 165 after 5 reps on the 5+ set. Overhead press moves to 95. Seated calves move to 195. Lower body returns to 260, 175 and 145 if Saturday's restart sets were all fast.\n\nThe run cap holds at 60 minutes. The 12/4 run did not happen.\n\nCore exercises are still to be chosen for the new gym.",
+      "reason": "No game Sunday 12/6. Runs are Tuesday and Friday. Upper body and seated calves go right after Tuesday's run. Lower body goes Wednesday, the day after a run and two days before the next one. Pulldown and arms go right after Friday's run.\n\nNo deload this week. Thanksgiving week did that job.\n\nBench holds at 165 after 5 reps on the 5+ set. Overhead press moves to 95. Seated calves move to 195. Squat goes to 175 and RDL to 145 after fast sets on 12/5. Trap bar starts at 240: it was taken on 12/5.\n\nThe run cap holds at 60 minutes. The 12/4 run did not happen.\n\nCore exercises are still to be chosen for the new gym.",
       "schedule": [
         {
           "day": "Sun",
@@ -10697,25 +10698,26 @@
             {
               "name": "Single-Leg Calf Raise (HSR)",
               "sets": "3x6/leg",
-              "notes": "Use the load set on Saturday. Rep 6 is the last full-tempo rep. Floor range, no heel drop, 3s up and 3s down. Fallback: 35 lb dumbbell held."
+              "notes": "If the machine is taken, hold a 35 lb dumbbell instead. Do not drop to bodyweight. Rep 6 is the last full-tempo rep. Floor range, 3s up and 3s down.",
+              "weight": "BW + 67 lb/leg, machine"
             },
             {
               "name": "Trap Bar Deadlift",
               "sets": "3x5",
-              "weight": "260 lbs",
-              "notes": "Back to the pre-layoff load if Saturday's 240 sets were all fast. If not, repeat 240. End the set at the first slow rep."
+              "weight": "240 lbs",
+              "notes": "First trap bar session since 11/18, so start at the restart load. If it is taken, do squats first and come back to it. End the set at the first slow rep."
             },
             {
               "name": "Back Squat",
               "sets": "3x5",
               "weight": "175 lbs",
-              "notes": "Back to the pre-layoff load if Saturday's 165 sets were all fast. If not, repeat 165. At least parallel, heels flat."
+              "notes": "Up from 165 after three fast sets on 12/5. At least parallel, heels flat. End the set at the first slow rep."
             },
             {
               "name": "Barbell Romanian Deadlift",
               "sets": "3x5",
               "weight": "145 lbs",
-              "notes": "Back to the pre-layoff load if Saturday's 135 sets were all fast. If not, repeat 135. Hinge to a hamstring stretch, flat back."
+              "notes": "Up from 135 after three fast sets on 12/5. Hinge to a hamstring stretch, flat back, bar close to the legs."
             },
             {
               "name": "Dumbbell Lateral Raise",

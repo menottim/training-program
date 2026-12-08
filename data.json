@@ -4182,7 +4182,8 @@
       "activity": "Basketball",
       "duration": "40 min",
       "intensity": "high",
-      "notes": "Tuesday AM pickup. Run 1 of Week 40. Under the 60 minute cap. First run after the 12/5 right hamstring tightness."
+      "notes": "Tuesday AM pickup. Run 1 of Week 40. Under the 60 minute cap. Calf and achilles: mild, about 1-2/10. Right hamstring: faint tightness, 1-2/10, did not change how he played.",
+      "achillesPain": "1-2"
     }
   ],
   "scienceReviews": [
@@ -4780,6 +4781,10 @@
     {
       "date": "2026-12-05",
       "notes": "Right hamstring tightness after RDLs: gradual onset during the sets, no pop or sharp grab, mid-belly, 2-3/10 at rest and walking. Stairs pain-free. Passive straight-leg raise near symmetric. Reads as load-related tightness, not a strain. Recheck Monday."
+    },
+    {
+      "date": "2026-12-08",
+      "notes": "Right hamstring 3 days after the 12/5 tightness: faint, 1-2/10 during and after 40 min of high-intensity basketball. Not yet clear (clear means 0/10), so Nordics wait. Calf and achilles mild 1-2/10, side not given."
     }
   ],
   "modifiedWeeks": {

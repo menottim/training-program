@@ -41,9 +41,10 @@ __From 2026-11-10 to at least the end of February 2027 the athlete has free week
 - __Basketball days are tendon days. Cluster them, then rest.__ Never two basketball days in a row. Leave about 48 hours between them.
 - __The athlete picks the run days each week; runs are available at 11:30 AM most weekdays.__ The rules are fixed, the days are not: never two run days in a row, never the day after a Sunday game, at most 3 basketball days a week including Sunday. A missed run is not made up on a consecutive day. Log each session on the day it actually ran.
 - __Run days are Sunday, Tuesday and Friday (set 2026-12-02 by the athlete).__ This replaces the two shapes set on 2026-11-28. Standing shape:
-  - Sun run. Mon rest. Tue run, then upper and seated calves. Wed lower and standing calves. Thu rest. Fri run, then pulldown, arms and core. Sat rest, weigh-in.
+  - __From Week 41 (chosen 2026-12-09):__ Sun run. Mon upper body. Tue run only. Wed lower and standing calves. Thu rest. Fri run, then pulldown, arms, core and seated calves. Sat rest, weigh-in.
+  - Why: the Tuesday upper after a run missed 2 of 2 weeks (Weeks 39 and 40), and each miss pushed lower body onto a day before a run. Upper on its own day does not depend on a run. Calf work lands on Wed and Fri, never the day before a run.
   - Wednesday is the only lower slot that is the day after a run and not the day before one. If a Sunday is skipped, the shape does not change.
-  - Week 39 was a one-time exception: upper ran Wed 12/2 because the Tuesday upper did not happen, and lower ran Sat 12/5 because there was no game Sunday 12/6.
+  - Weeks 39 and 40 were exceptions: the Tuesday upper did not happen, so upper ran Wednesday and lower ran Saturday 12/5 (no Sunday game) and Thursday 12/10 (game on Sunday 12/13).
   - __Christmas week (12/20 to 12/26):__ off 12/24 to 12/26, so the Fri run drops. The rest of the shape stands.
   - The athlete chose on 2026-11-28 to have each week authored once he confirms that Sunday. Ask before the week rolls over.
 - __Upper body may go right after a run. Lower body may not. Changed 2026-11-28 at the athlete's request__, replacing the 11/11 rule that kept all barbell work off run days. Placement:

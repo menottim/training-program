@@ -10806,6 +10806,181 @@
           "longDesc": "Weigh in: morning, after the bathroom, before breakfast, minimal clothing, same scale. Report weight and body fat. Tell the coach by tonight if you will play Sunday."
         }
       ]
+    },
+    "41": {
+      "title": "New shape: Monday upper",
+      "blockLabel": "Power and jump",
+      "subtitle": "Runs Sun, Tue, Fri. Upper Mon. Lower Wed.",
+      "reason": "New weekly shape. Upper body gets its own day on Monday, so it does not depend on a run. Tuesday is a run only. Lower body and standing calves go Wednesday, the day after a run and two days before the next. Pulldown, arms, core and seated calves go right after Friday's run.\n\nNordic curls start on Wednesday only if the right hamstring reads 0/10. Loads for upper and lower body follow this week's sessions.\n\nCore exercises are still to be chosen for the new gym.",
+      "schedule": [
+        {
+          "day": "Sun",
+          "date": "2026-12-13",
+          "type": "game",
+          "desc": "Basketball AM",
+          "longDesc": "Sunday pickup, 60 minutes maximum.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "60 min cap",
+              "weight": "game",
+              "notes": "Stop if calf, achilles or right hamstring pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
+            }
+          ]
+        },
+        {
+          "day": "Mon",
+          "date": "2026-12-14",
+          "type": "training",
+          "desc": "Upper body",
+          "longDesc": "No basketball. Bench carries the one calibration set of the week. Every other barbell set stops at five. Report the morning calf and hamstring read.",
+          "exercises": [
+            {
+              "name": "Bench Press",
+              "sets": "3x5, set 3 = 5+",
+              "weight": "165 lbs",
+              "notes": "Calibration set on set 3. 5 to 6 reps holds. 7 to 8 adds 5. 9 to 10 adds 10. Stop at the last clean rep, cap 10. Bar to mid chest, full lockout."
+            },
+            {
+              "name": "Close Grip Bench Press",
+              "sets": "3x5",
+              "weight": "125 lbs",
+              "notes": "Hands shoulder width, elbows tucked, bar to lower chest. Stop at five."
+            },
+            {
+              "name": "Bent Over Barbell Row",
+              "sets": "3x5",
+              "weight": "155 lbs",
+              "notes": "Flat back, bar to the lower ribs. Stop at five."
+            },
+            {
+              "name": "Strict Overhead Press",
+              "sets": "3x5",
+              "weight": "95 lbs",
+              "notes": "Standing. No leg dip, no leg drive, no lean back. Collarbone to full lockout. All three sets fast, then add 5 next week."
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "date": "2026-12-15",
+          "type": "game",
+          "desc": "Run: basketball",
+          "longDesc": "Play at 11:30, 60 minutes maximum. No lifting today.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "60 min cap",
+              "weight": "game",
+              "notes": "Stop if calf, achilles or right hamstring pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "date": "2026-12-16",
+          "type": "training",
+          "desc": "Standing calves, lower body",
+          "longDesc": "No basketball. Standing calves first, then barbell, then Nordic curls if the hamstring is clear. Every barbell set ends at the first slow rep.",
+          "exercises": [
+            {
+              "name": "Single-Leg Calf Raise (HSR)",
+              "sets": "3x6/leg",
+              "notes": "If the machine is taken, hold a 35 lb dumbbell instead. Do not drop to bodyweight. Rep 6 is the last full-tempo rep. Floor range, 3s up and 3s down.",
+              "weight": "BW + 67 lb/leg, machine"
+            },
+            {
+              "name": "Trap Bar Deadlift",
+              "sets": "3x5",
+              "weight": "240 lbs",
+              "notes": "Set from Thursday 12/10. If every set was fast, add 10. End the set at the first slow rep."
+            },
+            {
+              "name": "Back Squat",
+              "sets": "3x5",
+              "weight": "175 lbs",
+              "notes": "At least parallel, heels flat. End the set at the first slow rep. Add 10 after three fast sets."
+            },
+            {
+              "name": "Barbell Romanian Deadlift",
+              "sets": "3x5",
+              "weight": "135 lbs",
+              "notes": "Holds at 135 until the right hamstring reads 0/10, then 145. Hinge to a hamstring stretch, flat back, bar close to the legs."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "2x10-12",
+              "weight": "17.5 lb DBs",
+              "notes": "Raise to shoulder height. Last set to failure."
+            },
+            {
+              "name": "Nordic Hamstring Curl",
+              "sets": "2x3",
+              "weight": "bodyweight",
+              "notes": "Only if the right hamstring reads 0/10 walking and jogging. Otherwise skip. GHR, or heels anchored under a pad. Lower slowly through the range you control, then push back up. Partial range is fine."
+            }
+          ]
+        },
+        {
+          "day": "Thu",
+          "date": "2026-12-17",
+          "type": "rest",
+          "desc": "Rest",
+          "longDesc": "No basketball, no lifting. A walk or easy bike is fine."
+        },
+        {
+          "day": "Fri",
+          "date": "2026-12-18",
+          "type": "training",
+          "desc": "Run, then arms and seated calves",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and seated calves right after, about 30 minutes. If the run does not happen, lift anyway.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "60 min cap",
+              "weight": "game",
+              "notes": "Stop if calf, achilles or right hamstring pain passes 3/10. Report minutes, intensity and a 0 to 10 calf number."
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": "2x6-8",
+              "weight": "150 lbs",
+              "notes": "Up one plate after 2x8 at 145. Full stretch at the top, bar to upper chest. Both sets to failure."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "3x6-10",
+              "weight": "20 lb DBs",
+              "notes": "Add a rep or two each week until 3x10. Raise to shoulder height, no swing or shrug. Last set to failure."
+            },
+            {
+              "name": "Cable Triceps Pushdown",
+              "sets": "3x10-12",
+              "weight": "47.5 lbs",
+              "notes": "Up one plate after 3x12 at 42.5. Elbows pinned, full lockout. Last set to failure."
+            },
+            {
+              "name": "Cable Biceps Curl",
+              "sets": "3x10-12",
+              "weight": "47.5 lbs",
+              "notes": "Hold until all sets reach 12. Full extension at the bottom, no swing. Last set to failure."
+            },
+            {
+              "name": "Seated Calf Raise (HSR)",
+              "sets": "3x8",
+              "weight": "195 lbs",
+              "notes": "Up from 180 after 8, 10, 10. Rep 8 is the last full-tempo rep. Knees bent, full range, 3s up and 3s down. Fallback: barbell on the knees."
+            }
+          ]
+        },
+        {
+          "day": "Sat",
+          "date": "2026-12-19",
+          "type": "rest",
+          "desc": "Rest, weigh-in",
+          "longDesc": "Weigh in: morning, after the bathroom, before breakfast, same scale. Report weight and body fat. Tell the coach if you will play Sunday."
+        }
+      ]
     }
   }
 }

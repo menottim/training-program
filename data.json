@@ -4184,6 +4184,41 @@
       "intensity": "high",
       "notes": "Tuesday AM pickup. Run 1 of Week 40. Under the 60 minute cap. Calf and achilles: mild, about 1-2/10. Right hamstring: faint tightness, 1-2/10, did not change how he played.",
       "achillesPain": "1-2"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "training",
+      "activity": "Upper body, seated calves (Wed Phase 3)",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": "3x5, set 3 = 6",
+          "weight": "165 lbs",
+          "notes": "5+ set: 6 reps, up from 5 on 12/2."
+        },
+        {
+          "name": "Close Grip Bench Press",
+          "sets": "3x5",
+          "weight": "125 lbs"
+        },
+        {
+          "name": "Bent Over Barbell Row",
+          "sets": "3x5",
+          "weight": "155 lbs"
+        },
+        {
+          "name": "Strict Overhead Press",
+          "sets": "3x5",
+          "weight": "95 lbs"
+        },
+        {
+          "name": "Seated Calf Raise (HSR)",
+          "sets": "3x10",
+          "weight": "200 lbs",
+          "notes": "Top of the range was hard to reach. Full range not on every rep."
+        }
+      ],
+      "notes": "Upper as prescribed, moved from Tuesday. Bench 5+ set: 6 reps, so 165 holds. Overhead press 95 for 3x5. Seated calves 200 for 3x10 with an incomplete top position."
     }
   ],
   "scienceReviews": [
@@ -10839,7 +10874,7 @@
               "name": "Bench Press",
               "sets": "3x5, set 3 = 5+",
               "weight": "165 lbs",
-              "notes": "Calibration set on set 3. 5 to 6 reps holds. 7 to 8 adds 5. 9 to 10 adds 10. Stop at the last clean rep, cap 10. Bar to mid chest, full lockout."
+              "notes": "Holds after 6 reps on the 5+ set. Calibration set on set 3. 7 to 8 reps adds 5. Stop at the last clean rep, cap 10. Bar to mid chest, full lockout."
             },
             {
               "name": "Close Grip Bench Press",
@@ -10856,8 +10891,8 @@
             {
               "name": "Strict Overhead Press",
               "sets": "3x5",
-              "weight": "95 lbs",
-              "notes": "Standing. No leg dip, no leg drive, no lean back. Collarbone to full lockout. All three sets fast, then add 5 next week."
+              "weight": "100 lbs",
+              "notes": "Up from 95 after 3x5. No leg dip, no lean back. Collarbone to full lockout. If set 1 slows, go back to 95."
             }
           ]
         },
@@ -10968,8 +11003,8 @@
             {
               "name": "Seated Calf Raise (HSR)",
               "sets": "3x8",
-              "weight": "195 lbs",
-              "notes": "Up from 180 after 8, 10, 10. Rep 8 is the last full-tempo rep. Knees bent, full range, 3s up and 3s down. Fallback: barbell on the knees."
+              "weight": "200 lbs",
+              "notes": "Full range on every rep: all the way up, hold 1 second at the top, then 3 seconds down. End the set when a rep cannot reach the top. Report reps per set."
             }
           ]
         },

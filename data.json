@@ -10649,8 +10649,8 @@
     "40": {
       "title": "Standing shape, first full week",
       "blockLabel": "Power and jump",
-      "subtitle": "Runs Tue and Fri. Lower Wednesday.",
-      "reason": "No game Sunday 12/6. Runs are Tuesday and Friday. Upper body and seated calves go right after Tuesday's run. Lower body goes Wednesday, the day after a run and two days before the next one. Pulldown and arms go right after Friday's run.\n\nNo deload this week. Thanksgiving week did that job.\n\nBench holds at 165 after 5 reps on the 5+ set. Overhead press moves to 95. Seated calves move to 195. Squat goes to 175 after fast sets on 12/5. RDL holds at 135 after right hamstring tightness on 12/5. Trap bar starts at 240: it was taken on 12/5.\n\nThe run cap holds at 60 minutes. The 12/4 run did not happen.\n\nCore exercises are still to be chosen for the new gym.",
+      "subtitle": "Runs Tue and Fri. Upper Wed, lower Thu.",
+      "reason": "Runs are Tuesday and Friday. The Tuesday upper day did not run, so upper body goes Wednesday. Sunday 12/13 has a game, so Saturday is not open: lower body goes Thursday, the day before Friday's run, once only. Pulldown and arms go right after Friday's run.\n\nNo deload this week.\n\nBench holds at 165. Overhead press 95. Seated calves 195. Squat 175. Trap bar starts at 240. RDL holds at 135 after right hamstring tightness on 12/5.\n\nThe run cap holds at 60 minutes.",
       "schedule": [
         {
           "day": "Sun",
@@ -10669,16 +10669,25 @@
         {
           "day": "Tue",
           "date": "2026-12-08",
-          "type": "training",
-          "desc": "Run, then upper body and seated calves",
-          "longDesc": "Play at 11:30. Then lift right after; upper body is not affected by playing first. Order: barbell, then seated calves. Bench carries the one calibration set of the week. Every other barbell set stops at five. If the run does not happen, lift anyway.",
+          "type": "game",
+          "desc": "Run: basketball",
+          "longDesc": "Played 40 minutes. The upper day moved to Wednesday.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
               "sets": "11:30 AM, 60 min cap",
               "weight": "game",
               "notes": "60 min cap. Right hamstring check first: play only if walking and a slow jog are pain-free. Warm up with 4 build-up runs to about 80%. Stop if the hamstring passes 2/10 or grabs. Report minutes, intensity and a 0 to 10 calf number."
-            },
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "date": "2026-12-09",
+          "type": "training",
+          "desc": "Upper body, seated calves",
+          "longDesc": "Moved from Tuesday. No basketball today. Order: barbell, then seated calves. Bench carries the one calibration set of the week. Every other barbell set stops at five.",
+          "exercises": [
             {
               "name": "Bench Press",
               "sets": "3x5, set 3 = 5+",
@@ -10712,11 +10721,11 @@
           ]
         },
         {
-          "day": "Wed",
-          "date": "2026-12-09",
+          "day": "Thu",
+          "date": "2026-12-10",
           "type": "training",
           "desc": "Standing calves, lower body",
-          "longDesc": "No basketball. Standing calves first, then barbell. Every barbell set ends at the first slow rep. No reps-plus set on a lower day.",
+          "longDesc": "Moved from Wednesday. This is the day before Friday's run, once only, because Sunday has a game. Every barbell set ends at the first slow rep. RDL: stop at the hamstring stretch, and end the set if the right hamstring passes 2/10.",
           "exercises": [
             {
               "name": "Single-Leg Calf Raise (HSR)",
@@ -10749,13 +10758,6 @@
               "notes": "Raise to shoulder height. Last set to failure."
             }
           ]
-        },
-        {
-          "day": "Thu",
-          "date": "2026-12-10",
-          "type": "rest",
-          "desc": "Rest",
-          "longDesc": "No basketball, no lifting. A walk or easy bike is fine."
         },
         {
           "day": "Fri",

@@ -10770,7 +10770,7 @@
           "date": "2026-12-10",
           "type": "training",
           "desc": "Standing calves, lower body",
-          "longDesc": "Moved from Wednesday. This is the day before Friday's run, once only, because Sunday has a game. Every barbell set ends at the first slow rep. RDL: stop at the hamstring stretch, and end the set if the right hamstring passes 2/10.",
+          "longDesc": "Did not run. Lower body moves to Wednesday 12/16.",
           "exercises": [
             {
               "name": "Single-Leg Calf Raise (HSR)",
@@ -10809,7 +10809,7 @@
           "date": "2026-12-11",
           "type": "training",
           "desc": "Run, then pulldown and arms",
-          "longDesc": "Play at 11:30. Then pulldown and arms right after, about 20 minutes. Core is added here once the new-gym exercises are chosen. If the run does not happen, lift anyway.",
+          "longDesc": "Played 30 minutes, 0/10 calf. Pulldown and arms did not run.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
@@ -10938,13 +10938,13 @@
               "name": "Trap Bar Deadlift",
               "sets": "3x5",
               "weight": "240 lbs",
-              "notes": "Set from Thursday 12/10. If every set was fast, add 10. End the set at the first slow rep."
+              "notes": "First trap bar session since 11/18, because 12/10 did not run. Start at the restart load. End the set at the first slow rep."
             },
             {
               "name": "Back Squat",
               "sets": "3x5",
               "weight": "175 lbs",
-              "notes": "At least parallel, heels flat. End the set at the first slow rep. Add 10 after three fast sets."
+              "notes": "Up from 165 after three fast sets on 12/5. At least parallel, heels flat. End the set at the first slow rep."
             },
             {
               "name": "Barbell Romanian Deadlift",

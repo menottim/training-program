@@ -4229,6 +4229,38 @@
       "intensity": "high",
       "notes": "Friday morning pickup. Run 2 of Week 40. Under the 60 minute cap. No calf or achilles pain.",
       "achillesPain": 0
+    },
+    {
+      "date": "2026-12-14",
+      "type": "training",
+      "activity": "Upper body (Mon Phase 3)",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": "3x5, set 3 = 7",
+          "weight": "165 lbs",
+          "notes": "5+ set: 7 reps, up from 6 on 12/9. Go to 170 next week."
+        },
+        {
+          "name": "Close Grip Bench Press",
+          "sets": "3x5",
+          "weight": "125 lbs"
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": "1x10, 1x10, 1x10",
+          "weight": "100/120/140 lbs",
+          "notes": "Replaced the barbell row. The equipment was not free. Ramped sets."
+        },
+        {
+          "name": "Seated Shoulder Press Machine",
+          "sets": "3x5",
+          "weight": "50 lbs",
+          "notes": "Replaced the strict overhead press. The equipment was not free. Machine load does not carry to the barbell."
+        }
+      ],
+      "notes": "Morning read: calf and achilles 0/10. Right hamstring had a light spasm overnight, 1/10, and felt fine on waking. Bench 5+ set: 7 reps, so bench goes to 170. Close grip as prescribed. Cable row and machine press replaced the barbell row and strict press because the equipment was not free. Strict press holds at 100 for its first test.",
+      "achillesPain": 0
     }
   ],
   "scienceReviews": [
@@ -10870,7 +10902,7 @@
           "date": "2026-12-14",
           "type": "training",
           "desc": "Upper body",
-          "longDesc": "No basketball. Bench carries the one calibration set of the week. Every other barbell set stops at five. Report the morning calf and hamstring read.",
+          "longDesc": "Done. Bench 165 for 5, 5 and 7, so 170 next week. Close grip as prescribed. Cable row and machine press replaced the barbell row and strict press because the equipment was not free. Strict press holds at 100. Morning read: calf 0/10, right hamstring 1/10 overnight spasm, fine on waking.",
           "exercises": [
             {
               "name": "Bench Press",

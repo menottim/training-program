@@ -4261,6 +4261,14 @@
       ],
       "notes": "Morning read: calf and achilles 0/10. Right hamstring had a light spasm overnight, 1/10, and felt fine on waking. Bench 5+ set: 7 reps, so bench goes to 170. Close grip as prescribed. Cable row and machine press replaced the barbell row and strict press because the equipment was not free. Strict press holds at 100 for its first test.",
       "achillesPain": 0
+    },
+    {
+      "date": "2026-12-15",
+      "type": "game",
+      "activity": "Basketball",
+      "duration": "30 min",
+      "intensity": "high",
+      "notes": "Tuesday pickup. Run 1 of Week 41. Hard effort. Under the 60 minute cap. Calf and achilles not reported."
     }
   ],
   "scienceReviews": [
@@ -10935,7 +10943,7 @@
           "date": "2026-12-15",
           "type": "game",
           "desc": "Run: basketball",
-          "longDesc": "Play at 11:30, 60 minutes maximum. No lifting today.",
+          "longDesc": "Done. 30 minutes, hard effort. Under the 60 minute cap. Calf and achilles not reported.",
           "exercises": [
             {
               "name": "Basketball (pickup)",

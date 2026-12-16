@@ -4268,7 +4268,7 @@
       "activity": "Basketball",
       "duration": "30 min",
       "intensity": "high",
-      "notes": "Tuesday pickup. Run 1 of Week 41. Hard effort. Under the 60 minute cap. Calf and achilles not reported."
+      "notes": "Tuesday pickup. Run 1 of Week 41. Hard effort. Under the 60 minute cap. Calf cramp in the afternoon, side not given. It went away after about 20 seconds."
     }
   ],
   "scienceReviews": [
@@ -4451,6 +4451,12 @@
       "week": 39,
       "findings": "Triggered by right hamstring tightness during barbell RDLs on 12/5 (3x5 at 135, 17 days after the last lower session). No hamstring file existed in knowledge/; created knowledge/hamstring-strain.md from new searches.\n\nTriage. Gradual onset within the sets, no pop or grab, 2-3/10, mid-belly, stairs pain-free, passive SLR near symmetric. Passive SLR deficit is one of two clinical findings that independently predict time to return (BJSM 2014;48(18):1358). Strain signs (altered gait, focal tenderness, pain on resisted knee flexion) absent per report; palpation and resisted testing not yet checked. Mid-belly and gradual onset fit neither the slow stretch-type pattern near the ischial tuberosity (Askling 2006, PMID 16371489) nor a sprint-type strain. Read: load-related tightness. Moderate.\n\nRisk. Green 2020 (PMID 32299793): older age SMD 1.6, previous calf strain RR 1.5, running exposure and hamstring strength the most consistent factors. The athlete has age 40, the 6/21 gastroc strain, and a running ramp to 3 runs a week. The log shows no knee-flexion hamstring work since the GHR on 5/20; the RDL is the only hamstring loading. That is the gap.\n\nPrevention. NHE programs halve HSI: RR 0.49 (95% CI 0.32 to 0.74), 15 studies, 8,459 athletes (van Dyk 2019, DOI 10.1136/bjsports-2018-100045); exercise interventions RR 0.49 (0.40 to 0.59) (Eur J Sport Sci 2020, PMID 31680644). Strong.\n\nManagement. Pain-threshold rehab matched pain-free for RTP and gave better knee-flexor strength (Hickey 2020, PMID 32005093). Early rehab onset faster RTS (Bayer 2018, PMID 30043997). Early lengthening not faster (Vermeulen 2022, DOI 10.1136/bjsports-2020-103405). Reinjury flags: AKE discomfort and lower SLR on the injured side (Zein 2024, DOI 10.1136/bjsports-2023-107878).",
       "changes": "1. knowledge/hamstring-strain.md created (10 references, triage protocol, return and prevention).\n2. Week 40: Tue 12/8 run gated on pain-free walking and slow jog, 4 build-up runs, stop above 2/10 or a grab. Wed 12/9 RDL held at 135. Mon 12/7 hamstring recheck (pain, walking, stairs, SLR side to side).\n3. CLAUDE.md: Nordic hamstring exercise added to the lower day from the week after the tightness clears, 2x3 partial-range lowering, plus one rep a week to 2x6. Athlete agreed 12/5. Starting dose is reasoning.\n4. Not changed: squat 175 and trap bar 240 on 12/9, calf maintenance, run cap 60."
+    },
+    {
+      "date": "2026-12-16",
+      "week": 41,
+      "findings": "Full review at the athlete's request, on Opus 5.5. Window: 11/29 to 12/15 (Weeks 39 to 41), since the 11/28 full review and the 12/5 hamstring review.\n\nLifting compliance. Barbell days: Week 39 2 of 2 (upper 12/2 moved from Tue, lower 12/5 with hack squat for the taken trap bar). Week 40 1 of 2 (upper 12/9; lower 12/10 did not run). Week 41 1 of 1 so far (upper 12/14 on its day; lower due 12/16). Accessory day (pulldown, arms): Week 39 1 of 1, Week 40 0 of 1. Lower body has run once in four weeks (12/5); trap bar not since 11/18. The pattern inverted: runs now happen and lifts miss. Runs since 11/29: 5 of 6 (11/29, 12/1, 12/8, 12/11, 12/15; 12/3 missed), 30 to 40 min each, high. Before 11/28: 2 of 5. The Week 41 shape (Mon upper, Wed lower) produced its first on-day upper session 12/14. Wed 12/16 is its first test for lower.\n\nHSR. Maintenance target 2 heavy sessions a week. Week 39: 1 (seated 12/2 at 180, under an 8RM; standing 12/5 bodyweight only, machine taken, does not count). Week 40: 1 (seated 12/9, 200x10 with incomplete top position). Standing single-leg loaded work: none since 11/18, 28 days. Achilles stiffness returned to baseline after one month without loading (Kubo 2012, PMID 22105708; knowledge/achilles-tendinopathy-hsr.md). The strained gastrocnemius side has gone that long. Retest last run 11/18 (10/10, 0%).\n\nCalf cramp 12/15 PM, after 30 min hard basketball, released in about 20 s, side unknown. Exercise-associated cramps are best explained by altered neuromuscular control (fatigue), not dehydration or electrolyte loss; the electrolyte evidence is anecdotal and four prospective cohorts did not support it (Schwellnus 2009, Br J Sports Med 43(6):401-8, PMID 18981039). Moderate. A cramp that resolves fully in seconds is not a strain sign. Strain or rupture signs to screen: residual focal pain, pain on push-off or stairs, swelling or warmth (knowledge/calf-strain-rehab.md). None reported. Reasoning, labelled speculation: a 4-week gap in standing calf loading plus a rising hard-run frequency fits the fatigue model. Same pattern as the 12/14 overnight hamstring spasm. One event is not a trend. No knowledge file yet; write one if cramps recur.\n\nPain. Achilles and calf reads since 11/29: 0 to 2/10 on 8 reads, stiffness under 15 min, settled inside 24 h. No Section 4 return-to-treatment trigger met. 12/15 read not given. Right hamstring: 2-3/10 (12/5), 1-2 (12/8), 1/10 overnight spasm (12/14). Not clear by the 0/10 definition, so the Nordic has not started. Knee-flexion hamstring loading: none since the GHR on 5/20. Pain-threshold rehab matched pain-free rehab for return to play and gave better knee-flexor strength (Hickey 2020, PMID 32005093). A 0/10 gate during 3 runs a week may never open. Raised with the athlete, not changed.\n\nVolume, Week 40 actual: chest 6, row 3, vertical press 3, seated calf 3; quads, glutes, hamstrings 0; vertical pull 0; core 0. Direct core: none since 11/20, four weeks. Core for the new gym was never chosen. Lower and core are below every Section 3 floor; upper meets the two-day table.\n\nProgression. Bench 165: 5+ set read 5, 6, 7 reps (12/2, 12/9, 12/14), so 170 per the table. Close grip 125 three clean sessions: 130. Row 155 three clean sessions: 160. OHP 95x3x5 on 12/9; 100 untested (machine sub 12/14). Pulldown 145 2x8: 150. Squat 175 (11/18), 165 crisp 12/5. Trap bar 260 (11/18), restart 240. Targets: bench 135 (4/7) to 165 (12/14) is about 3.6 lb a month; 155 on 6/10 to 165 is about 1.7 a month in the last six months. 225x5 by 2027-09-08 now needs about 6.4 lb a month from 170. The bench horizon is at risk. Not changed: the lift is progressing, not stalled (Section 7 revisits on a 3-week stall). Trap bar 385 by 2028-03-08 needs about 4.6 a month from 260 and squat 315 about 5.2 from 175; both depend on the lower day running.\n\nBody composition. No weigh-in since 11/2: 0 of 6 Saturdays. The fourth goal has no data. No trend can be called.\n\nDeload. No reactive trigger: RPE not drifting, bench rising. Week 42 has 3 forced rest days (12/24 to 12/26). Week 44 scheduled deload: reactive only, expect to skip (Coleman 2024, PMID 38274324).",
+      "changes": "1. activityLog and bodyLog 12/15: calf cramp recorded.\n2. Week 41 Wed 12/16: calf check before standing calves (0/10 walking and easy raises; else 35 lb dumbbell). Retest as set 1 if clear. Trap bar starts 240, drops to 230 if set 1 is slow (28 days off sits at the 4-week band edge, knowledge/detraining-and-return.md).\n3. Week 42 authored (Christmas week): Sun optional run. Mon upper and seated calves (Fri is off). Tue run, then pulldown, arms and core. Wed lower and standing calves. Thu to Sat off. Run cap holds at 60 (cramp, hamstring not clear; actual play is 30 to 40, so the cap does not bind). Loads: bench 170, close grip 130, row 160, OHP 100, seated calf 200, pulldown 150. Lower loads follow 12/16: trap bar 250, squat 185 only if 12/16 sets were all fast. Core default: Pallof press and cable woodchop at 40 lb, cable only.\n4. Asked the athlete: Nordic gate at 0/10 versus 2/10 or lower.\n5. Not changed: two barbell days, calf maintenance at 2 heavy sessions, return-to-treatment triggers, target horizons, no nutrition guidance."
     }
   ],
   "bodyLog": [
@@ -4870,6 +4876,10 @@
     {
       "date": "2026-12-08",
       "notes": "Right hamstring 3 days after the 12/5 tightness: faint, 1-2/10 during and after 40 min of high-intensity basketball. Not yet clear (clear means 0/10), so Nordics wait. Calf and achilles mild 1-2/10, side not given."
+    },
+    {
+      "date": "2026-12-15",
+      "notes": "Calf cramp in the afternoon after 30 minutes of hard basketball. Released in about 20 seconds. Side not given. No report of pain, swelling or weakness after it."
     }
   ],
   "modifiedWeeks": {
@@ -10943,7 +10953,7 @@
           "date": "2026-12-15",
           "type": "game",
           "desc": "Run: basketball",
-          "longDesc": "Done. 30 minutes, hard effort. Under the 60 minute cap. Calf and achilles not reported.",
+          "longDesc": "Done. 30 minutes, hard effort. Calf cramp in the afternoon, gone after 20 seconds.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
@@ -10958,19 +10968,19 @@
           "date": "2026-12-16",
           "type": "training",
           "desc": "Standing calves, lower body",
-          "longDesc": "No basketball. Standing calves first, then barbell, then Nordic curls if the hamstring is clear. Every barbell set ends at the first slow rep.",
+          "longDesc": "No basketball. Standing calves first, then barbell, then Nordic curls if the hamstring is clear. Every barbell set ends at the first slow rep. Report the calf after yesterday's cramp: side, and any pain on walking.",
           "exercises": [
             {
               "name": "Single-Leg Calf Raise (HSR)",
               "sets": "3x6/leg",
-              "notes": "If the machine is taken, hold a 35 lb dumbbell instead. Do not drop to bodyweight. Rep 6 is the last full-tempo rep. Floor range, 3s up and 3s down.",
+              "notes": "Check first: walk and do 10 easy two-leg raises. If the calf is 0/10, set 1 is the retest: one set to the last full-tempo rep per leg. Then 2x6/leg. If it is above 0, hold a 35 lb dumbbell instead. Floor range, 3s up and 3s down.",
               "weight": "BW + 67 lb/leg, machine"
             },
             {
               "name": "Trap Bar Deadlift",
               "sets": "3x5",
               "weight": "240 lbs",
-              "notes": "First trap bar session since 11/18, because 12/10 did not run. Start at the restart load. End the set at the first slow rep."
+              "notes": "First trap bar session since 11/18, four weeks off. Start at 240. If set 1 is slow, drop to 230. End the set at the first slow rep."
             },
             {
               "name": "Back Squat",
@@ -11056,6 +11066,179 @@
           "type": "rest",
           "desc": "Rest, weigh-in",
           "longDesc": "Weigh in: morning, after the bathroom, before breakfast, same scale. Report weight and body fat. Tell the coach if you will play Sunday."
+        }
+      ]
+    },
+    "42": {
+      "title": "Christmas week",
+      "blockLabel": "Power and jump",
+      "subtitle": "Runs Sun, Tue. Upper Mon. Lower Wed. Off Thu to Sat.",
+      "reason": "Thursday to Saturday are off. The Friday run drops. Seated calves move to Monday after upper body. Pulldown, arms and core go after Tuesday's run.\n\nSunday is optional. Play only if the calf is 0/10 after the 12/15 cramp.\n\nThe run cap holds at 60 minutes. Lower loads go up only if Wednesday 12/16 sets were all fast.",
+      "schedule": [
+        {
+          "day": "Sun",
+          "date": "2026-12-20",
+          "type": "game",
+          "desc": "Optional run: basketball",
+          "longDesc": "Play only if you said yes on Saturday. 60 minutes maximum. Skip it if the calf is not 0/10.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "60 min cap",
+              "weight": "game",
+              "notes": "Stop if calf, achilles or right hamstring pain passes 3/10, or if a cramp returns. Report minutes, intensity and a 0 to 10 calf number."
+            }
+          ]
+        },
+        {
+          "day": "Mon",
+          "date": "2026-12-21",
+          "type": "training",
+          "desc": "Upper body, seated calves",
+          "longDesc": "Order: barbell, then seated calves. Bench carries the one calibration set of the week. Every other barbell set stops at five.",
+          "exercises": [
+            {
+              "name": "Bench Press",
+              "sets": "3x5, set 3 = 5+",
+              "weight": "170 lbs",
+              "notes": "Up from 165 after 7 reps on the 5+ set. 5 to 6 reps holds. 7 to 8 adds 5. Stop at the last clean rep, cap 10. Bar to mid chest, full lockout."
+            },
+            {
+              "name": "Close Grip Bench Press",
+              "sets": "3x5",
+              "weight": "130 lbs",
+              "notes": "Up from 125 after three clean sessions. Hands shoulder width, elbows tucked, bar to lower chest. Stop at five."
+            },
+            {
+              "name": "Bent Over Barbell Row",
+              "sets": "3x5",
+              "weight": "160 lbs",
+              "notes": "Up from 155 after three clean sessions. Flat back, bar to the lower ribs. If no bar is free, seated cable row 3x10 at 140."
+            },
+            {
+              "name": "Strict Overhead Press",
+              "sets": "3x5",
+              "weight": "100 lbs",
+              "notes": "First test at 100. Standing, no leg dip, no lean back. Collarbone to full lockout. If set 1 slows, go back to 95."
+            },
+            {
+              "name": "Seated Calf Raise (HSR)",
+              "sets": "3x8",
+              "weight": "200 lbs",
+              "notes": "Knees bent, all the way up, hold 1 second, 3 seconds down. End the set when a rep cannot reach the top. Fallback: barbell on the knees."
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "date": "2026-12-22",
+          "type": "training",
+          "desc": "Run, then pulldown, arms, core",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and core right after, about 30 minutes. If the run does not happen, lift anyway.",
+          "exercises": [
+            {
+              "name": "Basketball (pickup)",
+              "sets": "60 min cap",
+              "weight": "game",
+              "notes": "Stop if calf, achilles or right hamstring pain passes 3/10, or if a cramp returns. Report minutes, intensity and a 0 to 10 calf number."
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": "2x6-8",
+              "weight": "150 lbs",
+              "notes": "Up one plate after 2x8 at 145. Full stretch at the top, bar to upper chest. Both sets to failure."
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": "3x6-10",
+              "weight": "20 lb DBs",
+              "notes": "Add a rep or two each week until 3x10. Raise to shoulder height, no swing or shrug. Last set to failure."
+            },
+            {
+              "name": "Cable Triceps Pushdown",
+              "sets": "3x10-12",
+              "weight": "47.5 lbs",
+              "notes": "Up one plate after 3x12 at 42.5. Elbows pinned, full lockout. Last set to failure."
+            },
+            {
+              "name": "Cable Biceps Curl",
+              "sets": "3x10-12",
+              "weight": "47.5 lbs",
+              "notes": "Hold until all sets reach 12. Full extension at the bottom, no swing. Last set to failure."
+            },
+            {
+              "name": "Pallof Press",
+              "sets": "2x6/side",
+              "weight": "40 lbs",
+              "notes": "Cable at chest height. Press out, hold 2 seconds, no rotation. Last set to failure."
+            },
+            {
+              "name": "Cable Woodchop (Low-to-High)",
+              "sets": "2x6/side",
+              "weight": "40 lbs",
+              "notes": "Rotate through the hips, arms long. Last set to failure."
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "date": "2026-12-23",
+          "type": "training",
+          "desc": "Standing calves, lower body",
+          "longDesc": "No basketball. Standing calves first, then barbell, then Nordic curls if the hamstring is clear. Every barbell set ends at the first slow rep.",
+          "exercises": [
+            {
+              "name": "Single-Leg Calf Raise (HSR)",
+              "sets": "3x6/leg",
+              "weight": "BW + 67 lb/leg, machine",
+              "notes": "If the machine is taken, hold a 35 lb dumbbell instead. Do not drop to bodyweight. Rep 6 is the last full-tempo rep. Floor range, 3s up and 3s down."
+            },
+            {
+              "name": "Trap Bar Deadlift",
+              "sets": "3x5",
+              "weight": "250 lbs",
+              "notes": "Only if all 12/16 sets at 240 were fast. Otherwise repeat 240. Toward 260 next. End the set at the first slow rep."
+            },
+            {
+              "name": "Back Squat",
+              "sets": "3x5",
+              "weight": "185 lbs",
+              "notes": "Only if all 12/16 sets at 175 were fast. Otherwise repeat 175. At least parallel, heels flat. End the set at the first slow rep."
+            },
+            {
+              "name": "Barbell Romanian Deadlift",
+              "sets": "3x5",
+              "weight": "135 lbs",
+              "notes": "Holds at 135 until the right hamstring reads 0/10, then 145. Hinge to a hamstring stretch, flat back, bar close to the legs."
+            },
+            {
+              "name": "Nordic Hamstring Curl",
+              "sets": "2x3",
+              "weight": "bodyweight",
+              "notes": "Only if the right hamstring reads 0/10 walking and jogging. Otherwise skip. GHR, or heels anchored under a pad. Lower slowly through the range you control. Partial range is fine."
+            }
+          ]
+        },
+        {
+          "day": "Thu",
+          "date": "2026-12-24",
+          "type": "rest",
+          "desc": "Off: Christmas Eve",
+          "longDesc": "No gym. A walk is fine."
+        },
+        {
+          "day": "Fri",
+          "date": "2026-12-25",
+          "type": "rest",
+          "desc": "Off: Christmas",
+          "longDesc": "No gym, no basketball."
+        },
+        {
+          "day": "Sat",
+          "date": "2026-12-26",
+          "type": "rest",
+          "desc": "Off",
+          "longDesc": "No gym. Weigh in if a scale is at hand: morning, after the bathroom, before breakfast. Tell the coach if you will play Sunday."
         }
       ]
     }

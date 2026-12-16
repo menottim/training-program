@@ -26,7 +26,7 @@ __Origin.__ Written 2026-12-05 after right hamstring tightness came on during ba
 - __Triage on the day.__ Ask: onset (gradual versus a sharp grab or pop), pain 0 to 10, location (mid-belly, high near the sitting bone, low near the knee), gait and stairs, and a passive SLR compared side to side. Sharp onset, a pop, bruising, a limp, painful stairs or a clear SLR deficit means a probable strain: stop sprinting and lower-body barbell work and refer for examination.
 - __Tightness protocol.__ Walk normally. No hard stretching or deep massage for 48 hours. Hold hinge loads for one session. Recheck at 48 hours with the same five questions.
 - __Return to basketball after tightness.__ Play only if walking and a slow jog are pain-free. Warm up with build-up runs to about 80% speed. Stop if the hamstring passes 2/10 or grabs. These thresholds are program reasoning, set to match the achilles pain rules; no study sets them for tightness.
-- __Prevention.__ Add the NHE (or a GHR eccentric) to the lower day once tightness has fully cleared. The meta-analyses support including the NHE; they do not set a starting dose for a 40-year-old. The program's start (2x3 slow lowering, partial range, one rep added per week) is reasoning chosen to limit the large first-week soreness the exercise causes.
+- __Prevention.__ Add the NHE (or a GHR eccentric) to the lower day once tightness reads 2/10 or less (changed 2026-12-16; see Corrections Log). The meta-analyses support including the NHE; they do not set a starting dose for a 40-year-old. The program's start (2x3 slow lowering, partial range, one rep added per week) is reasoning chosen to limit the large first-week soreness the exercise causes.
 
 ## Unresolved
 
@@ -50,3 +50,4 @@ __Origin.__ Written 2026-12-05 after right hamstring tightness came on during ba
 ## Corrections Log
 
 - __2026-12-05:__ File created. No earlier hamstring claims existed in `knowledge/`.
+- __2026-12-16:__ The prevention line said to start the NHE once tightness had fully cleared (0/10). Changed to 2/10 or less, at the athlete's choice. Reason: the 0/10 gate stayed shut for 11 days under 3 runs a week, and knee-flexion loading had been absent since 5/20. Support: pain-threshold rehab was not worse than pain-free rehab for return to play and gave greater knee-flexor strength (Hickey 2020, PMID 32005093). That trial studied acute strains, not tightness, so applying it here is reasoning. Moderate.

@@ -11056,8 +11056,8 @@
           "day": "Fri",
           "date": "2026-12-18",
           "type": "training",
-          "desc": "Run, then arms and seated calves",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and seated calves right after, about 30 minutes. If the run does not happen, lift anyway.",
+          "desc": "Run, then arms and standing calves",
+          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and standing calves right after, about 30 minutes. Standing calves replace seated this week. If the run does not happen, lift anyway.",
           "exercises": [
             {
               "name": "Basketball (pickup)",
@@ -11072,10 +11072,10 @@
               "notes": "Up one plate after 2x8 at 145. Full stretch at the top, bar to upper chest. Both sets to failure."
             },
             {
-              "name": "Dumbbell Lateral Raise",
-              "sets": "3x6-10",
-              "weight": "20 lb DBs",
-              "notes": "Add a rep or two each week until 3x10. Raise to shoulder height, no swing or shrug. Last set to failure."
+              "name": "Cable Lateral Raise",
+              "sets": "3x10-12",
+              "weight": "10 lbs",
+              "notes": "Replaces the dumbbell raise after a left shoulder pinch on 12/16. Arms slightly forward, raise only to the height that stays pain-free. Skip if the pinch returns."
             },
             {
               "name": "Cable Triceps Pushdown",
@@ -11090,10 +11090,10 @@
               "notes": "Hold until all sets reach 12. Full extension at the bottom, no swing. Last set to failure."
             },
             {
-              "name": "Seated Calf Raise (HSR)",
-              "sets": "3x8",
-              "weight": "200 lbs",
-              "notes": "Full range on every rep: all the way up, hold 1 second at the top, then 3 seconds down. End the set when a rep cannot reach the top. Report reps per set."
+              "name": "Single-Leg Calf Raise (HSR)",
+              "sets": "3x6/leg",
+              "weight": "BW + 67 lb/leg, machine",
+              "notes": "Set 1 is the retest: one set to the last full-tempo rep per leg. If the machine is taken, hold a 35 lb dumbbell. Floor range, 3s up and 3s down. Skip if the right calf is above 3/10 after the run."
             }
           ]
         },

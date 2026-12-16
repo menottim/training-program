@@ -4269,6 +4269,43 @@
       "duration": "30 min",
       "intensity": "high",
       "notes": "Tuesday pickup. Run 1 of Week 41. Hard effort. Under the 60 minute cap. Right calf cramp in the afternoon, the side without the June strain. It went away after about 20 seconds."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "training",
+      "activity": "Lower body (Wed Phase 3)",
+      "exercises": [
+        {
+          "name": "Trap Bar Deadlift",
+          "sets": "3x5",
+          "weight": "240 lbs",
+          "notes": "Fairly easy."
+        },
+        {
+          "name": "Back Squat",
+          "sets": "3x5",
+          "weight": "175 lbs",
+          "notes": "Hard."
+        },
+        {
+          "name": "Barbell Romanian Deadlift",
+          "sets": "3x5",
+          "weight": "135 lbs"
+        },
+        {
+          "name": "Dumbbell Lateral Raise",
+          "sets": "3x5",
+          "weight": "20 lb DBs",
+          "notes": "Left shoulder pinch."
+        },
+        {
+          "name": "Seated Leg Curl",
+          "sets": "1x10, 1x10, 1x10",
+          "weight": "70/100/100 lbs",
+          "notes": "In place of the Nordic. Equipment was not free."
+        }
+      ],
+      "notes": "Trap bar 240 fairly easy, so 250 next. Squat 175 hard, so it holds. RDL as prescribed. Lateral raise 3x5 at 20s with a left shoulder pinch. Seated leg curl in place of the Nordic. Standing calves not reported."
     }
   ],
   "scienceReviews": [
@@ -10968,7 +11005,7 @@
           "date": "2026-12-16",
           "type": "training",
           "desc": "Standing calves, lower body",
-          "longDesc": "No basketball. Standing calves first, then barbell, then Nordic curls if the hamstring is 2/10 or less. Every barbell set ends at the first slow rep. Report the right calf after yesterday's cramp: any pain on walking or push-off.",
+          "longDesc": "Done. Trap bar 240 fairly easy. Squat 175 hard. RDL 135. Lateral raise 3x5 with a left shoulder pinch. Seated leg curl in place of the Nordic.",
           "exercises": [
             {
               "name": "Single-Leg Calf Raise (HSR)",
@@ -11149,10 +11186,10 @@
               "notes": "Up one plate after 2x8 at 145. Full stretch at the top, bar to upper chest. Both sets to failure."
             },
             {
-              "name": "Dumbbell Lateral Raise",
-              "sets": "3x6-10",
-              "weight": "20 lb DBs",
-              "notes": "Add a rep or two each week until 3x10. Raise to shoulder height, no swing or shrug. Last set to failure."
+              "name": "Cable Lateral Raise",
+              "sets": "3x10-12",
+              "weight": "10 lbs",
+              "notes": "Replaces the dumbbell raise after a left shoulder pinch on 12/16. Arms slightly forward, raise only to the height that stays pain-free. Skip if the pinch returns."
             },
             {
               "name": "Cable Triceps Pushdown",
@@ -11197,13 +11234,13 @@
               "name": "Trap Bar Deadlift",
               "sets": "3x5",
               "weight": "250 lbs",
-              "notes": "Only if all 12/16 sets at 240 were fast. Otherwise repeat 240. Toward 260 next. End the set at the first slow rep."
+              "notes": "Up from 240, which was fairly easy on 12/16. Toward 260 next. End the set at the first slow rep."
             },
             {
               "name": "Back Squat",
               "sets": "3x5",
-              "weight": "185 lbs",
-              "notes": "Only if all 12/16 sets at 175 were fast. Otherwise repeat 175. At least parallel, heels flat. End the set at the first slow rep."
+              "weight": "175 lbs",
+              "notes": "Holds at 175: the 12/16 sets were hard. At least parallel, heels flat. End the set at the first slow rep."
             },
             {
               "name": "Barbell Romanian Deadlift",
@@ -11216,6 +11253,12 @@
               "sets": "2x3",
               "weight": "bodyweight",
               "notes": "Only if the right hamstring reads 2/10 or less walking and jogging. Stop if it passes 2/10. GHR, or heels anchored under a pad. Lower slowly through the range you control. Partial range is fine."
+            },
+            {
+              "name": "Seated Leg Curl",
+              "sets": "3x10",
+              "weight": "100 lbs",
+              "notes": "Use this if the GHR or a Nordic setup is not free. Full range, 2 seconds down. Last set to failure."
             }
           ]
         },

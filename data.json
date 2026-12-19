@@ -4306,6 +4306,46 @@
         }
       ],
       "notes": "Trap bar 240 fairly easy, so 250 next. Squat 175 hard, so it holds. RDL as prescribed. Lateral raise 3x5 at 20s with a left shoulder pinch. Seated leg curl in place of the Nordic. Standing calves skipped. No loaded standing calf work since 11/18."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "game",
+      "activity": "Basketball",
+      "duration": "25 min",
+      "intensity": "high",
+      "achillesPain": "1-2",
+      "notes": "Friday pickup. Run 2 of Week 41. Under the 60 minute cap. Calf and achilles mild, 1-2/10."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "training",
+      "activity": "Pulldown, arms, calves (Fri Phase 3)",
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "sets": "3x6",
+          "weight": "150 lbs",
+          "notes": "Up from 145. Six reps on all three sets."
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": "3x10",
+          "weight": "47.5 lbs",
+          "notes": "Up from 42.5."
+        },
+        {
+          "name": "Cable Biceps Curl",
+          "sets": "3x10",
+          "weight": "47.5 lbs"
+        },
+        {
+          "name": "Single-Leg Calf Raise",
+          "sets": "2x20/leg",
+          "weight": "bodyweight",
+          "notes": "Bodyweight only. Does not count as a heavy calf session."
+        }
+      ],
+      "notes": "Right after a 25 minute run. Cable lateral raise skipped. Pulldown 150 for 6s, so it holds until 2x8. Pushdown and curl hold at 47.5 until all sets reach 12. Standing calves at bodyweight, so Week 41 had no heavy calf session. Calf and achilles 1-2/10."
     }
   ],
   "scienceReviews": [
@@ -11057,7 +11097,7 @@
           "date": "2026-12-18",
           "type": "training",
           "desc": "Run, then arms and standing calves",
-          "longDesc": "Play at 11:30, 60 minutes maximum. Then pulldown, arms and standing calves right after, about 30 minutes. Standing calves replace seated this week. If the run does not happen, lift anyway.",
+          "longDesc": "Done. 25 minutes of pickup, high effort, calf and achilles 1-2/10. Pulldown 150 3x6. Pushdown and curl 47.5 3x10. Lateral raise skipped. Standing calves at bodyweight only, 2x20 per leg.",
           "exercises": [
             {
               "name": "Basketball (pickup)",

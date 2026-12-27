@@ -6,7 +6,7 @@ This file covers mild to moderate shoulder pain during pressing and arm raises: 
 
 It does NOT give a diagnosis. Nobody has examined this shoulder. The studies below enrolled patients with rotator cuff related shoulder pain, most of them with long-standing symptoms. Applying them to this athlete is extrapolation.
 
-__Origin.__ Written 2026-12-27. Left shoulder: a pinch on 20 lb dumbbell lateral raises on 12/16, then about 2/10 on bench at 165 and 4 to 5/10 on strict overhead press at 90 on 12/27. Location, rest pain and night pain are not known. The athlete paused overhead press and lateral raises through 2027-01-16, held bench and close grip, and asked for rehab work in the open slots. The log shows no direct external rotation work, and no face pulls since 2026-04-28.
+__Origin.__ Written 2026-12-27. Left shoulder: a pinch on 20 lb dumbbell lateral raises on 12/16, then about 2/10 on bench at 165 and 4 to 5/10 on strict overhead press at 90 on 12/27. It hurts only when lifting, not at rest or at night. Location is not known. The athlete paused overhead press and lateral raises through 2027-01-16, held bench and close grip, and asked for rehab work in the open slots. The log shows no direct external rotation work, and no face pulls since 2026-04-28.
 
 ## Key Findings
 

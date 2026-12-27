@@ -28,6 +28,7 @@ This directory holds the primary-source evidence for the recommendations in `CLA
 | [proximity-to-failure.md](proximity-to-failure.md) | How close to take a set to failure: strength is indifferent to RIR while hypertrophy is not, volume's diminishing returns hit strength harder, the 24-48 h fatigue clock after failure, velocity-loss thresholds and vertical jump, RIR prediction error, and the defensible case for "5+" AMRAP sets as calibration rather than stimulus | 2026-08-14 |
 | [energy-surplus-and-partitioning.md](energy-surplus-and-partitioning.md) | What fraction of a weight gain should be muscle: the 33% lean benchmark from sedentary overfeeding, calories setting fat gain while protein and training set lean gain, the energy cost asymmetry between muscle and fat, recommended surplus size and rate of gain, and how to read a measured lean-to-fat split | 2026-08-24 |
 | [shoulder-pain-rehab.md](shoulder-pain-rehab.md) | Shoulder pain with pressing: when to refer, cuff and scapular exercise evidence, load and pain limits, return to overhead work | 2026-12-27 |
+| [cardio-conditioning.md](cardio-conditioning.md) | Replacing basketball with cardio for a short gap: intervals vs steady work, weekly health target, tendon load, return to runs | 2026-12-27 |
 
 ## When to consult
 
